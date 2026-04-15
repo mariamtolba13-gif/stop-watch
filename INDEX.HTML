@@ -1,0 +1,55 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Time Management Tools</title>
+        
+        <style>
+            .display {
+                font-size: 3rem;
+                font-weight: bold;
+                font-family: monospace;
+            }
+    
+            .card {
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                border-radius: 15px;
+            }
+        </style>
+    </head>
+    
+    <body class="bg-light">
+    
+        <div class="container py-5">
+            <div class="row text-center g-4">
+    
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <h3 class="text-muted">Digital Clock</h3>
+                        <div id="clock" class="display text-primary my-3">00:00:00</div>
+                        <p class="text-secondary" id="date-display"></p>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <h3 class="text-muted">Stopwatch</h3>
+                        <div id="stopwatch" class="display text-success my-3">00:00:00</div>
+                        <div class="d-flex justify-content-center gap-2">
+                            <button class="btn btn-success px-4" onclick="startStopwatch()">Start</button>
+                            <button class="btn btn-warning px-4" onclick="pauseStopwatch()">Pause</button>
+                            <button class="btn btn-danger px-4" onclick="resetStopwatch()">Reset</button>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    
+        <script src="main.js"></script>
+    </body>
+    
+</html>
